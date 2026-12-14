@@ -60,7 +60,7 @@ TXT, TXT_DIM, ACCENT = (255, 255, 255), (168, 174, 184), (240, 128, 88)
 
 def parse_args():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--scenes-dir", default="tesla")
+    p.add_argument("--scenes-dir", default="truecolor_data")
     p.add_argument("--model", default="model3.keras")
     p.add_argument("--head", choices=["cnn", "svm", "rf"], default="svm")
     p.add_argument("--heads-file", default="classical_heads.joblib")
