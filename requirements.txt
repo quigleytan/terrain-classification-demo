@@ -1,0 +1,6 @@
+tensorflow==2.21.0
+scikit-learn==1.6.1
+joblib
+numpy
+opencv-python
+pillow
